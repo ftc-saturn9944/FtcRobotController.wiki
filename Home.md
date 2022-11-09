@@ -2,6 +2,8 @@
 
 ## Learning Java
 
+- [Bro Code Java Tutorial](https://www.youtube.com/watch?v=NBIUbTddde4&list=PLZPZq0r_RZOMhCAyywfnYLlrjiVOkdAI1)
+
 ## Robot Related
 
 - [Game Manual 0](https://gm0.org/en/latest/) - Tips and tricks to get started building a robot
